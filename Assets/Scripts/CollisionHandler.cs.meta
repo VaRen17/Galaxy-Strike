@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 8d2807c51f12c5e419af12a1650a683c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerExplosionVFX: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
